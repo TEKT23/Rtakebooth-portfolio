@@ -36,18 +36,18 @@ const Navbar = () => {
         {/* Desktop Links */}
         <div style={{ display: 'flex', gap: '30px', alignItems: 'center' }} className="desktop-nav">
           {navLinks.map((link) => (
-            <a key={link.title} href={link.href} style={{ 
-              fontSize: '12px', 
-              fontWeight: '600', 
+            <a key={link.title} href={link.href} style={{
+              fontSize: '12px',
+              fontWeight: '600',
               fontFamily: 'Space Mono',
               textTransform: 'uppercase'
             }}>
               {link.title}
             </a>
           ))}
-          <a href="https://wa.me/6281262771989" target="_blank" rel="noreferrer" className="pixel-button" style={{ 
-            fontSize: '10px', 
-            padding: '10px 15px' 
+          <a href="https://wa.me/6281262771989" target="_blank" rel="noreferrer" className="pixel-button" style={{
+            fontSize: '10px',
+            padding: '10px 15px'
           }}>
             Pesan Sekarang
           </a>
@@ -60,7 +60,7 @@ const Navbar = () => {
           <div style={{ width: '20px', height: '4px', backgroundColor: 'var(--text)' }} />
         </div>
       </div>
-      
+
       {/* CSS and Responsive styles inside the component for simplicity */}
       <style>{`
         @media (max-width: 768px) {
